@@ -26,3 +26,4 @@ python main.py
 ```bash
 python -m unittest test_nutricalc.py -v
 ```
+p.s.
